@@ -1,0 +1,31 @@
+{
+  "id": "w0187",
+  "status": "approved",
+  "name": "ミカエル",
+  "reading": null,
+  "aliases": [],
+  "creators": [],
+  "honke": "鬼侍",
+  "sources": [
+    {
+      "label": "维护者提供的演示出处",
+      "url": "https://www.bilibili.com/video/BV1wqsz6mEpv/"
+    }
+  ],
+  "videos": [
+    {
+      "label": "第一个技 · 0:04",
+      "url": "https://www.bilibili.com/video/BV1wqsz6mEpv/?t=4"
+    },
+    {
+      "label": "参考演示 · 0:23",
+      "url": "https://www.bilibili.com/video/BV1jXbp6TES1/?t=23"
+    },
+    {
+      "label": "参考演示 · 2:10",
+      "url": "https://www.bilibili.com/video/BV116e26cEEB/?t=130"
+    }
+  ],
+  "note": "维护者确认本家鬼侍，名读 Kishi。三个时间点均由维护者提供。",
+  "updated": "2026-11-29"
+}

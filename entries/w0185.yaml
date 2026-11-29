@@ -1,0 +1,25 @@
+{
+  "id": "w0185",
+  "status": "approved",
+  "name": "アマテらんたろス",
+  "reading": null,
+  "aliases": [
+    "Amaterantarosu"
+  ],
+  "creators": [],
+  "honke": "らんたろ",
+  "sources": [
+    {
+      "label": "Wotagei USA",
+      "url": "https://wotagei.com/lumegei-waza#amaterantarosu"
+    }
+  ],
+  "videos": [
+    {
+      "label": "YouTube · 2:29",
+      "url": "https://youtu.be/PAG3MmjPe9g?t=149"
+    }
+  ],
+  "note": "本家署名由维护者确认。",
+  "updated": "2026-11-29"
+}
