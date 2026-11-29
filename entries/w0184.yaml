@@ -4,10 +4,13 @@
   "name": "味坂光司",
   "reading": null,
   "aliases": [
-    "Ajisaka kouji"
+    "Ajisaka kouji",
+    "味坂こうじ",
+    "こうじ"
   ],
   "creators": [],
   "honke": "味坂光司",
+  "personAliases": {"味坂光司": ["こうじ", "こうじお兄さん"]},
   "sources": [
     {
       "label": "Wotagei USA",

@@ -1,3 +1,4 @@
+import { buildApi } from './build-api.mjs';
 import { mkdirSync, readdirSync, readFileSync, writeFileSync, renameSync } from 'node:fs';
 const dir = new URL('../entries/',import.meta.url);
 const read = f => JSON.parse(readFileSync(new URL(f,dir),'utf8'));
@@ -40,6 +41,7 @@ for(const review of [true,false]){
 console.log(entries.length+' entries, '+entries.filter(e=>e.status==='approved').length+' approved');
 const catalog = readFileSync(new URL('../docs/catalog.js', import.meta.url), 'utf8').trim();
 const dictionaryRows = JSON.parse(catalog.slice('const dictionaryRows='.length, -1));
+buildApi(entries, dictionaryRows);
 const ids = new Set(entries.filter(e => e.status === 'approved').map(e => e.id));
 for (const row of dictionaryRows) ids.add(row.target || row.id);
 const readmePath = new URL('../README.md', import.meta.url);

@@ -17,6 +17,7 @@
   "videos": [
     {
       "label": "YouTube · 2:39 · 中间",
+      "locator": "中间",
       "url": "https://youtu.be/E1xxKzirtJY?t=159"
     }
   ],

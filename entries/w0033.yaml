@@ -16,6 +16,7 @@
   "videos": [
     {
       "label": "维护者提供 · 本家教学（0:24）",
+      "locator": "本家教学",
       "url": "https://www.youtube.com/watch?v=nJNZl-up5GA&t=24s",
       "labelI18n": {
         "ja": "管理者提供 · 作者の解説（0:24）",

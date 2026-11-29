@@ -6,6 +6,7 @@
   "aliases": [],
   "creators": [],
   "honke": "鬼侍",
+  "personAliases": {"鬼侍": ["Kishi"]},
   "sources": [
     {
       "label": "维护者提供的演示出处",
@@ -15,6 +16,7 @@
   "videos": [
     {
       "label": "第一个技 · 0:04",
+      "locator": "第一个技",
       "url": "https://www.bilibili.com/video/BV1wqsz6mEpv/?t=4"
     },
     {
