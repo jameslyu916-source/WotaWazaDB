@@ -98,10 +98,12 @@ function render(){
  document.querySelector('#count').textContent=rows.length?rows.length+' '+(lang==='en'&&rows.length===1?'entry':u[3]):entries.length?u[4]:review?labels[2]:u[5];
  for(const e of rows){
  const d=el('details','');d.id=e.id;d.open=opened.has(e.id)||linkedId===e.id;
- const s=el('summary','');s.append(el('strong',e.name),el('small',e.creators.join(lang==='en'?', ':'、')||u[6]));d.append(s);
+ const honke=e.honke||e.dictionaryHonke;
+ const honkeLabel=e.honke?{zh:'本家',ja:'本家',en:'Honke'}:{zh:'辞典所列本家',ja:'辞典の本家表記',en:'Honke credited by the dictionary'};
+ const honkeCredit=honke?honkeLabel[lang]+' · '+honke:'';
+ const s=el('summary','');s.append(el('strong',e.name),el('small',e.creators.join(lang==='en'?', ':'、')||honkeCredit||u[6]));d.append(s);
  if(e.reading||e.aliases.length)d.append(el('p',[e.reading,...e.aliases].filter(Boolean).join(' · ')));
- if(e.honke)d.append(el('p',({zh:'本家',ja:'本家',en:'Honke'})[lang]+' · '+e.honke));
- else if(e.dictionaryHonke)d.append(el('p',({zh:'辞典所列本家',ja:'辞典の本家表記',en:'Honke credited by the dictionary'})[lang]+' · '+e.dictionaryHonke));
+ if(honkeCredit)d.append(el('p',honkeCredit));
  const links=el('ul','');
  for(const item of [...e.videos,...e.sources]){
  const label=item.labelI18n?.[lang]||item.label;
