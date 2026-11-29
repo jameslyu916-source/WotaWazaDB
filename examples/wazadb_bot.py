@@ -12,7 +12,7 @@ ROLES = {"honke": "本家", "creator": "作成者", "performer": "演示者"}
 
 
 class WazaDB:
-    def __init__(self, base=BASE, interval=600):
+    def __init__(self, base=BASE, interval=24 * 60 * 60):
         self.base = base.rstrip("/") + "/"
         self.interval = interval
         self.checked_until = 0

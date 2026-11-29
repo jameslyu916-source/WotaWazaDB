@@ -18,7 +18,7 @@ WOTA 艺技档案。打开 `review.html` 可按技名、读音、别名或作成
 
 固定入口为 [api/v1/version.json](https://raw.githubusercontent.com/jameslyu916-source/WotaWazaDB/main/docs/api/v1/version.json)。使用 HTTP GET，无需密钥。每次运行下方构建命令都会从已公开条目和辞典生成 `docs/api/v1/`，发布时一起提交。
 
-1. 启动时读取 `version.json`，之后可每 10 分钟检查一次。仅当 `version` 变化时读取同目录的 `index.json`。版本是索引文件字节的 SHA-256。
+1. 首次查询时读取 `version.json`，之后在距上次成功检查满 24 小时后的首次查询时再检查。仅当 `version` 变化时读取同目录的 `index.json`。版本是索引文件字节的 SHA-256。
 2. 查技用 `skills` 的 ID、原名、读音和别名；重名时返回所有匹配 ID。查人用 `people` 的人名或已确认别名，按 `honke / creator / performer` 区分本家、作成者与演示者。查人列表可直接从索引生成。
 3. 查单技时按 ID 取 `entries/{id}.json`。每项的 `revision` 是详情文件的 SHA-256；可复用版本相同的缓存，清除已从索引移除的 ID。若请求过程中发布了新版而校验失败，稍后重新读取版本和索引。
 4. 详情提供别名、读音、作成者、本家、参考视频、定位及出处。空署名表示未知。视频 `startSeconds` 的单位为秒，缺失时为 null；`locator` 可标注站位或顺序。群回复可直接按字段排版。审核备注不进入接口。
