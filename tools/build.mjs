@@ -20,7 +20,8 @@ if(process.argv[2]==='approve'){
     writeFileSync(tmp,JSON.stringify(e,null,2)+'\n',{flag:'wx'});renameSync(tmp,dest);
   }
 }
-const template=readFileSync(new URL('../site.html',import.meta.url),'utf8');
+const personNames=readFileSync(new URL('./person-names.json',import.meta.url),'utf8').trim();
+const template=readFileSync(new URL('../site.html',import.meta.url),'utf8').replace('/*PERSON_NAMES*/{}',()=>personNames);
 for(const review of [true,false]){
   const data=entries.filter(e=>review ? e.status==='pending' || e.pendingVideos?.length : e.status==='approved').map(({pendingVideos=[],...entry})=>{
     if(review) entry.videos=[...entry.videos,...pendingVideos.map(v=>({...v,pending:true}))];

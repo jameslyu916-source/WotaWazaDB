@@ -3,6 +3,7 @@ import { mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from 
 
 const root = new URL('../docs/api/v1/', import.meta.url);
 const unique = values => [...new Set(values.filter(Boolean))];
+const personNames = JSON.parse(readFileSync(new URL('./person-names.json',import.meta.url)));
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 
 function write(relative, data) {
@@ -66,12 +67,17 @@ export function buildApi(entries, rows) {
   const skills = [];
   const people = Object.create(null);
   for (const r of records.values()) {
+    for (const credit of [...r.honke,...r.creators,...r.videos.map(v=>v.performer)].filter(Boolean)) {
+      for (const n of credit.split(/\s*[&⧸]\s*/)) {
+        if(personNames[n]) r.personAliases[n]=unique([...(r.personAliases[n]||[]),...personNames[n]]);
+      }
+    }
     if (!/^[wht]\d+$/.test(r.id)) throw Error('Unexpected public ID: ' + r.id);
     const revision = write('entries/' + r.id + '.json', r);
     skills.push({id:r.id, name:r.name, aliases:r.aliases, reading:r.reading, revision});
     for (const [role, names] of [['honke', r.honke], ['creator', r.creators], ['performer', unique(r.videos.map(v => v.performer))]]) {
       for (const name of names) {
-        for (const alias of unique([name, ...(r.personAliases[name] || []), ...name.split(/\s+&\s+/)])) {
+        for (const alias of unique([name,...name.split(/\s*[&⧸]\s*/).flatMap(n=>[n,...(r.personAliases[n]||[])])])) {
           (people[alias] ||= []).push({id:r.id, role, credit:name});
         }
       }
