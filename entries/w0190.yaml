@@ -1,0 +1,36 @@
+{
+  "id": "w0190",
+  "status": "approved",
+  "name": "アプセトネデブ",
+  "reading": null,
+  "aliases": [
+    "Apuseto nedebu"
+  ],
+  "creators": [
+    "うさもち"
+  ],
+  "honke": "うさもち",
+  "personAliases": {
+    "うさもち": [
+      "Usamochi"
+    ]
+  },
+  "sources": [
+    {
+      "label": "美表第 24 行",
+      "url": "https://wotagei.com/lumegei-waza#apuseto-nedebu"
+    },
+    {
+      "label": "日文 Wiki*",
+      "url": "https://wikiwiki.jp/neosr/アプセトネデブ"
+    }
+  ],
+  "videos": [
+    {
+      "label": "X 原帖",
+      "url": "https://x.com/usmt_8/status/884056415953764352"
+    }
+  ],
+  "note": "",
+  "updated": "2026-12-03"
+}

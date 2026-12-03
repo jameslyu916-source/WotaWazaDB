@@ -1,0 +1,36 @@
+{
+  "id": "w0191",
+  "status": "approved",
+  "name": "アマデウス",
+  "reading": null,
+  "aliases": [
+    "Amadeus"
+  ],
+  "creators": [
+    "ギア"
+  ],
+  "honke": "ギア",
+  "personAliases": {
+    "ギア": [
+      "Gear"
+    ]
+  },
+  "sources": [
+    {
+      "label": "美表第 8 行",
+      "url": "https://wotagei.com/lumegei-waza#amadeus"
+    },
+    {
+      "label": "灰機アマテラス頁",
+      "url": "https://wotagei.huijiwiki.com/wiki/アマテラス〈天照〉"
+    }
+  ],
+  "videos": [
+    {
+      "label": "GinyuforcE 官方 YouTube 2:06",
+      "url": "https://youtu.be/PhFuP_ih8I0?t=126"
+    }
+  ],
+  "note": "",
+  "updated": "2026-12-03"
+}

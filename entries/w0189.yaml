@@ -1,0 +1,30 @@
+{
+  "id": "w0189",
+  "status": "approved",
+  "name": "アロンアルファ改",
+  "reading": null,
+  "aliases": [
+    "Aron Alpha Kai"
+  ],
+  "creators": [],
+  "honke": "なおじん",
+  "personAliases": {
+    "なおじん": [
+      "Naojin"
+    ]
+  },
+  "sources": [
+    {
+      "label": "美表第 27 行",
+      "url": "https://wotagei.com/lumegei-waza#aron-alpha-kai"
+    }
+  ],
+  "videos": [
+    {
+      "label": "YouTube 技連 0:14",
+      "url": "https://youtu.be/D4A_nnh77rw?t=14"
+    }
+  ],
+  "note": "",
+  "updated": "2026-12-03"
+}

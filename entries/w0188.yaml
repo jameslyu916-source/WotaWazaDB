@@ -1,0 +1,35 @@
+{
+  "id": "w0188",
+  "status": "approved",
+  "name": "フロントバレット",
+  "reading": null,
+  "aliases": [],
+  "creators": [
+    "ギア"
+  ],
+  "honke": null,
+  "personAliases": {
+    "ギア": [
+      "Gear"
+    ]
+  },
+  "sources": [
+    {
+      "label": "ギア本人說明",
+      "url": "https://www.youtube.com/watch?v=e2vYZ5gq_48"
+    }
+  ],
+  "videos": [
+    {
+      "label": "2021 年合集轉載及技單",
+      "url": "https://www.bilibili.com/video/BV1Xh411y7CZ/"
+    },
+    {
+      "label": "ギア技連 2:36",
+      "url": "https://www.youtube.com/watch?v=e2vYZ5gq_48&t=156s",
+      "performer": "ギア"
+    }
+  ],
+  "note": "作成者暫記ギア。ギア本人亦提及可能是ふぇると的技。",
+  "updated": "2026-12-03"
+}

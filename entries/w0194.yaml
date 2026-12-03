@@ -1,0 +1,47 @@
+{
+  "id": "w0194",
+  "status": "approved",
+  "name": "白虎鎮魔",
+  "reading": null,
+  "aliases": [
+    "Byakko Chinma"
+  ],
+  "creators": [],
+  "honke": "小可",
+  "personAliases": {
+    "小可": [
+      "はづき"
+    ]
+  },
+  "sources": [
+    {
+      "label": "美表對應行",
+      "url": "https://wotagei.com/lumegei-waza#byakko-chinma"
+    },
+    {
+      "label": "YouTube 原連結",
+      "url": "https://www.youtube.com/watch?v=mpsDEFI93qo"
+    }
+  ],
+  "videos": [
+    {
+      "label": "YouTube 原連結",
+      "url": "https://www.youtube.com/watch?v=mpsDEFI93qo&t=80s",
+      "performer": "小可"
+    },
+    {
+      "label": "Bilibili 授權轉載",
+      "url": "https://www.bilibili.com/video/BV1Ci4y1b73A/"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/watch?v=mnO6mpsKlQ8"
+    },
+    {
+      "label": "牛乳特戦隊版本",
+      "url": "https://www.youtube.com/watch?v=zV04xG0p0Jo"
+    }
+  ],
+  "note": "",
+  "updated": "2026-12-03"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "w0192",
+  "status": "approved",
+  "name": "アサナギ",
+  "reading": null,
+  "aliases": [
+    "Asanagi"
+  ],
+  "creators": [
+    "okailove"
+  ],
+  "honke": "okailove",
+  "personAliases": {
+    "らて": [
+      "Latte",
+      "latte"
+    ]
+  },
+  "sources": [
+    {
+      "label": "美表對應行",
+      "url": "https://wotagei.com/lumegei-waza#asanagi"
+    },
+    {
+      "label": "日文 Wiki*",
+      "url": "https://wikiwiki.jp/neosr/アサナギ"
+    },
+    {
+      "label": "灰機合集索引",
+      "url": "https://wotagei.huijiwiki.com/wiki/GinyuforcE_技的大全集"
+    }
+  ],
+  "videos": [
+    {
+      "label": "@14ttE 的 X 帖",
+      "url": "https://x.com/14ttE/status/1140983156671041538",
+      "performer": "らて"
+    }
+  ],
+  "note": "",
+  "updated": "2026-12-03"
+}
